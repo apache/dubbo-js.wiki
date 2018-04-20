@@ -1,1 +1,1 @@
-Welcome to the node-jsonrpc-dubbo wiki!
+Welcome to the dubbo2.js wiki!
