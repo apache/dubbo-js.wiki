@@ -6,7 +6,6 @@ yarn add dubbo2.js # npm install dubbo2.js --save
 ## create dubbo object
 ```js
 const dubbo = Dubbo.from({
-  dubboVersion          //当前dubbo的版本 (string类型); 必传
   application           //记录应用的名称，zookeeper的调用时候写入consumer 类型：({name: string};) 可选
   register              //设置zookeeper注册中心地址 必填 类型string
   interfaces            //设置zk监听的接口名称 类型 Array<string> 必填
